@@ -1,0 +1,52 @@
+Absolutely, Harsh! Here's a simple sample website using HTML, CSS, and a bit of JavaScript. You can copy this into a file named index.html and open it in your browser:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Sample Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8;
+      margin: 0;
+      padding: 20px;
+    }
+    header {
+      background-color: #0077cc;
+      color: white;
+      padding: 10px;
+      text-align: center;
+    }
+    main {
+      margin-top: 20px;
+    }
+    button {
+      padding: 10px 20px;
+      background-color: #0077cc;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #005fa3;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Website</h1>
+  </header>
+  <main>
+    <p>This is a simple website created using HTML, CSS, and JavaScript.</p>
+    <button onclick="showMessage()">Click Me</button>
+    <p id="message"></p>
+  </main>
+  <script>
+    function showMessage() {
+      document.getElementById("message").textContent = "Thanks for clicking!";
+    }
+  </script>
+</body>
+</html>
+
